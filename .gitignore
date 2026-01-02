@@ -1,0 +1,23 @@
+# Ignore Isaac Sim installation
+isaac-sim/
+
+# Ignore experiments and backups
+extras/
+
+# Python venv
+drone_venv/
+__pycache__/
+*.pyc
+
+# PX4 build artifacts
+PX4-Autopilot/build/
+PX4-Autopilot/px4_sitl_default/
+
+# Logs and cache
+logs/
+cache/
+.omni/
+
+# OS files
+.DS_Store
+Thumbs.db
